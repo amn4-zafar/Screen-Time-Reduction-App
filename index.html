@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Screen Time Reduction App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📱 Screen Time Reduction App</h1>
+
+<div class="box">
+
+  <div class="input-area">
+    <label>Today's Screen Time (minutes)</label>
+    <input type="number" id="screenTime">
+
+    <label>Daily Goal (minutes)</label>
+    <input type="number" id="goal">
+
+    <button onclick="saveData()">Save Today</button>
+
+    <h2 id="result"></h2>
+    <h3 id="streak"></h3>
+  </div>
+
+  <canvas id="chart" width="360" height="200"></canvas>
+
+  <h3>📅 Weekly History</h3>
+  <div id="history"></div>
+
+  <h3>📊 Weekly Statistics</h3>
+  <div id="stats"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

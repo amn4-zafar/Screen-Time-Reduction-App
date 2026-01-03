@@ -1,0 +1,64 @@
+body {
+    background: #0f172a;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+  
+.box {
+    background: #1e293b;
+    padding: 25px;
+    width: 380px;
+    margin: auto;
+    border-radius: 12px;
+}
+  
+.input-area {
+    margin-bottom: 15px;
+}
+  
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 5px;
+    border: none;
+}
+  
+button {
+    padding: 10px;
+    width: 100%;
+    background: #38bdf8;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+  
+canvas {
+    margin-top: 15px;
+    background: #020617;
+    border-radius: 8px;
+}
+  
+#history {
+    margin-top: 10px;
+    text-align: left;
+}
+  
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px;
+    border-radius: 6px;
+    margin: 4px 0;
+}
+  
+  .success { background: #14532d; }
+  .fail { background: #7f1d1d; }
+  
+#stats {
+    text-align: left;
+    margin-top: 8px;
+}
+  
